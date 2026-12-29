@@ -1582,5 +1582,29 @@
   "price": 59.75,
   "avg50": 66.58,
   "changed": false
+ },
+ {
+  "ts": "2026-12-29T07:21:46+00:00",
+  "coin": "Bitcoin",
+  "state": "OUT",
+  "price": 48968.4,
+  "avg50": 55032.61,
+  "changed": false
+ },
+ {
+  "ts": "2026-12-29T07:21:46+00:00",
+  "coin": "Ethereum",
+  "state": "OUT",
+  "price": 1573.05,
+  "avg50": 1625.34,
+  "changed": false
+ },
+ {
+  "ts": "2026-12-29T07:21:46+00:00",
+  "coin": "Solana",
+  "state": "OUT",
+  "price": 60.05,
+  "avg50": 66.06,
+  "changed": false
  }
 ]
